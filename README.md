@@ -1,5 +1,5 @@
 <div align="center">
-  <h2>DoVideoAI</h2>
+  <h2>ParseVideoAI</h2>
   
   <p>
     <img src="https://img.shields.io/badge/Java-21-E76F00?style=flat-square" alt="Java 21">
@@ -19,23 +19,25 @@
 
 致力于将长视频转化为可检索、可追溯、可继续追问的结构化知识。
 
-DoVideoAI 由 Norris576 维护，基于 MIT 许可的开源项目继续开发。
+ParseVideoAI 由 Norris576 维护，基于 MIT 许可的 DoVideoAI 项目继续开发。
 
 </div>
 
 ## 项目预览
 
+以下截图来自更名前的界面。
+
 **登录与注册**
 
-![DoVideoAI 登录与注册](docs/images/login-register.png)
+![ParseVideoAI 登录与注册](docs/images/login-register.png)
 
 **视频工作台**
 
-![DoVideoAI 视频工作台](docs/images/video-library.png)
+![ParseVideoAI 视频工作台](docs/images/video-library.png)
 
 **Agent 目标输入**
 
-![DoVideoAI Agent 目标输入](docs/images/agent-compose.png)
+![ParseVideoAI Agent 目标输入](docs/images/agent-compose.png)
 
 **Agent 分析结果**
 
@@ -49,7 +51,7 @@ DoVideoAI 由 Norris576 维护，基于 MIT 许可的开源项目继续开发。
 
 ## 核心功能
 
-长视频处理天然是**长耗时、高资源消耗、外部调用成本敏感**的场景。DoVideoAI 的设计都围绕这一背景展开，可以概括为四层能力。
+长视频处理天然是**长耗时、高资源消耗、外部调用成本敏感**的场景。ParseVideoAI 的设计都围绕这一背景展开，可以概括为四层能力。
 
 ### 🎬 可靠的视频任务链路
 
@@ -245,7 +247,7 @@ docker compose --env-file .env down
 ## 目录结构
 
 ```text
-DoVideoAI
+ParseVideo-AI
 ├── client/              # Vue 3 工作台
 ├── server/              # Spring Boot API 与 Video Agent
 ├── extension/           # Chrome 侧栏扩展与回归测试

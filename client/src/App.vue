@@ -6,8 +6,8 @@
     <header class="navbar">
       <div class="nav-content">
         <div class="brand">
-          <span class="brand-do">DO</span>
-          <span class="brand-video">Video</span>
+          <span class="brand-prefix">Parse</span>
+          <span class="brand-video">VideoAI</span>
           <span class="beta-badge">PRO</span>
         </div>
 
@@ -1664,7 +1664,7 @@ body,
   align-items: baseline;
   gap: 2px;
 }
-.brand-do {
+.brand-prefix {
   font-family: 'Dela Gothic One', sans-serif;
   font-size: 1.8rem;
   color: var(--text-main);
@@ -2776,7 +2776,7 @@ body,
   .nav-content {
     padding: 0 1rem;
   }
-  .brand-do,
+  .brand-prefix,
   .brand-video {
     font-size: 1.25rem;
   }
